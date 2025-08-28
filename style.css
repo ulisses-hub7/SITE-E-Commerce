@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ECF0F1;
+    color: #2C3E50;
+  }
+  
+  header {
+    background: #2C3E50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+  }
+  
+  header h1 {
+    margin: 0;
+    font-size: 28px;
+  }
+  
+  nav {
+    background: #34495E;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+  }
+  
+  nav a:hover {
+    text-decoration: underline;
+  }
+  
+  .search-bar {
+    margin: 10px auto;
+    text-align: center;
+  }
+  
+  .search-bar input {
+    padding: 7px;
+    width: 60%;
+    max-width: 400px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  main {
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .produto {
+    display: inline-block;
+    width: 200px;
+    margin: 10px;
+    background: white;
+    border-radius: 6px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    padding: 10px;
+    vertical-align: top;
+  }
+  
+  .produto img {
+    max-width: 100%;
+    border-radius: 6px;
+  }
+  
+  button, .btn {
+    background: #2C3E50;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  button:hover, .btn:hover {
+    background: #1A252F;
+  }
+  
+  .login-box {
+    width: 300px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  }
+  
+  .login-box input {
+    width: 90%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  footer {
+    background: #2C3E50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+  }
+  
